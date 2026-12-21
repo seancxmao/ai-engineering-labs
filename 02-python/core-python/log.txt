@@ -1,0 +1,4 @@
+hello world!
+hello world!
+<_io.TextIOWrapper name='<stdout>' mode='w' encoding='utf-8'>
+<class '_io.TextIOWrapper'>
